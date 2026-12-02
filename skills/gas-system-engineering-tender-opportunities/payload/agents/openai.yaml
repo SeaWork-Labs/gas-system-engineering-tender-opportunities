@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "燃气系统工程招投标商机"
+display_name_en: "Gas System Engineering Tender Opportunities"
+short_description: "燃气系统首页快查，区分管网户内、调压计量与报警联动，按需核验范围资格，半年分析披露样本"
+description: "查询燃气系统工程招中标线索，区分室外管网、庭院户内安装、更新改造、调压计量和报警切断联动。默认全国近30天第1页，分列施工、设备供装、设计总承包与检测维护；按需核验气种压力口径、工程接口、验收及资格。分析默认近6个月，说明样本和金额边界，不把燃料采购、综合包内含或历史中标当独立在招商机。"
+default_prompt: "使用 $gas-system-engineering-tender-opportunities 查询燃气系统工程招投标商机，默认全国近30天第1页，区分管网户内、调压计量、报警联动及施工供货维护；按需核验接口验收和资格，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天燃气系统工程招投标商机，先展示第1页，区分管网、户内安装、调压计量和报警联动，列出匹配依据与待核验项。"
+- "核验我提供的燃气系统公告，整理气种压力口径、施工供货与接驳边界、验收及资格要求，不补造技术参数、通气条件或可投结论。"
+- "分析燃气系统工程招中标情况，未指定时间时默认近6个月，分列管网安装、调压计量、报警联动及检测维护，说明样本覆盖与金额口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find gas system engineering tenders and awards in Jiangsu from the past 30 days, starting with page one and distinguishing networks, building installations, regulation and metering, and alarm interlocks, with matching evidence and unverified items."
+- "Check my gas system notice for stated gas type and pressure definitions, construction and supply boundaries, connections, acceptance and qualifications without inventing technical parameters, gas commissioning conditions or eligibility conclusions."
+- "Analyze gas system engineering tenders and awards, defaulting to the past six calendar months when unspecified, separating networks and installations, regulation and metering, alarm interlocks and inspection or maintenance, and disclosing sample coverage and amount definitions before offering a longer period."
+interface:
+  display_name: "燃气系统工程招投标商机"
+  short_description: "燃气系统首页快查，区分管网户内、调压计量与报警联动，按需核验范围资格，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $gas-system-engineering-tender-opportunities 查询燃气系统工程招投标商机，默认全国近30天第1页，区分管网户内、调压计量、报警联动及施工供货维护；按需核验接口验收和资格，分析默认近6个月并说明样本限制。"
